@@ -12,8 +12,6 @@
 		<local:ViewModel/>
 	</Window.DataContext>
 	<Window.Resources>
-		<BitmapImage UriSource="./resource/Open.png" x:Key="Open"/>
-		<BitmapImage UriSource="./resource/Save.png" x:Key="Save"/>
 		<local:MonsterTypeConverter x:Key="MonsterTypeConverter"/>
 		<local:EggExpConverter x:Key="EggExpConverter"/>
 	</Window.Resources>
@@ -28,12 +26,8 @@
 			</MenuItem>
 		</Menu>
 		<ToolBar DockPanel.Dock="Top">
-			<Button Height="32" Click="MenuItemFileOpen_Click">
-				<Image Source="{StaticResource Open}"/>
-			</Button>
-			<Button Height="32" Click="MenuItemFileSave_Click">
-				<Image Source="{StaticResource Save}"/>
-			</Button>
+			<Button Content="📁" FontSize="20" Height="32" Click="MenuItemFileOpen_Click"/>
+			<Button Content="💾" FontSize="20" Height="32" Click="MenuItemFileSave_Click"/>
 		</ToolBar>
 		<TabControl>
 			<TabItem Header="Basic">
